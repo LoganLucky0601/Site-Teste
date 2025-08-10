@@ -1,0 +1,239 @@
+/* Reset Básico e Fontes */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1.5rem 0;
+    text-align: center;
+    border-bottom: 5px solid #007BFF;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+}
+
+header p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+/* Main Content */
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+section {
+    margin-bottom: 2.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #ddd;
+}
+
+section:last-child {
+    border-bottom: none;
+}
+
+h2 {
+    color: #007BFF;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 0.5rem;
+}
+
+/* Seção de Anatomia */
+#anatomia .image-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#anatomia figure {
+    margin: 0;
+    text-align: center;
+}
+
+#anatomia img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#anatomia figcaption {
+    margin-top: 0.5rem;
+    font-style: italic;
+    color: #555;
+}
+
+/* Tabela de Exercícios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1.5rem;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+thead {
+    background-color: #007BFF;
+    color: #fff;
+}
+
+th {
+    font-weight: bold;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+.muscle-group {
+    font-weight: bold;
+    color: #333;
+    background-color: #e9ecef;
+    vertical-align: middle;
+    text-align: center;
+    writing-mode: vertical-lr; /* Escreve o texto verticalmente */
+    text-orientation: mixed;
+    transform: rotate(180deg); /* Gira para a orientação correta */
+}
+
+/* Seção de Sugestões */
+#sugestoes .sugestao {
+    background: #eef7ff;
+    border-left: 5px solid #007BFF;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 0 8px 8px 0;
+}
+
+#sugestoes h3 {
+    margin-top: 0;
+    color: #0056b3;
+}
+
+#sugestoes ul {
+    padding-left: 20px;
+}
+
+#sugestoes ul ul {
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1.5rem 0;
+    background-color: #333;
+    color: #fff;
+    margin-top: 2rem;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    th, td {
+        font-size: 0.9rem;
+        padding: 8px 10px;
+    }
+
+    .muscle-group {
+        writing-mode: horizontal-tb;
+        transform: none;
+        text-align: left;
+    }
+
+    /* Força a tabela a não ser tão larga */
+    table, thead, tbody, th, td, tr {
+		display: block;
+	}
+
+    thead tr {
+        position: absolute;
+		top: -9999px;
+		left: -9999px;
+    }
+
+    tr { border: 1px solid #ccc; }
+
+    td {
+        border: none;
+		border-bottom: 1px solid #eee;
+		position: relative;
+		padding-left: 50%;
+    }
+
+    td:before {
+        position: absolute;
+		top: 6px;
+		left: 6px;
+		width: 45%;
+		padding-right: 10px;
+		white-space: nowrap;
+        font-weight: bold;
+    }
+
+    /* Labels para as colunas */
+    td:nth-of-type(1):before { content: "Grupo Muscular"; }
+    td:nth-of-type(2):before { content: "Exercício"; }
+    td:nth-of-type(3):before { content: "Tipo"; }
+    td:nth-of-type(4):before { content: "Equipamento"; }
+    td:nth-of-type(5):before { content: "Variação"; }
+    td:nth-of-type(6):before { content: "Observação"; }
+
+    /* Esconde as colunas que não fazem sentido nesse layout */
+    .muscle-group {
+        display: table-cell; /* Reverte para o comportamento padrão */
+        border-bottom: 2px solid #007BFF;
+    }
+
+    tbody td:nth-of-type(1) {
+        background-color: #e9ecef;
+        font-weight: bold;
+    }
+
+    tbody td:not(:nth-of-type(1))::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        font-weight: bold;
+    }
+
+    /* Remove o label da primeira célula (grupo muscular) */
+    tbody td:nth-of-type(1)::before {
+        content: "";
+    }
+}
