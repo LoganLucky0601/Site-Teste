@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guia de Exercícios de Musculação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Guia de Exercícios de Musculação</h1>
+    <p>Selecione um grupo muscular na imagem para ver os exercícios.</p>
+    <div class="container">
+        <div class="image-container">
+            <img src="assets/image.png" alt="Grupos musculares">
+        </div>
+        <div class="controls-container">
+            <h3>Grupos Musculares</h3>
+            <button class="muscle-btn" data-muscle="peitoral">Peitoral</button>
+            <button class="muscle-btn" data-muscle="costas">Costas</button>
+            <button class="muscle-btn" data-muscle="ombros">Ombros</button>
+            <button class="muscle-btn" data-muscle="bracos">Braços</button>
+            <button class="muscle-btn" data-muscle="pernas">Pernas</button>
+            <!-- Adicionar mais botões para outros grupos musculares -->
+        </div>
+        <div class="table-container">
+            <h2 id="muscle-group-title">Selecione um grupo muscular</h2>
+            <table id="exercise-table">
+                <thead>
+                    <tr>
+                        <th>Grupo Muscular</th>
+                        <th>Nome do Exercício</th>
+                        <th>Tipo (Isolado ou Composto)</th>
+                        <th>Equipamento/Ferramenta</th>
+                        <th>Variação Alternativa</th>
+                        <th>Observação/Benefícios</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Os dados da tabela serão inseridos aqui dinamicamente -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <div class="summary-container">
+        <h2>Combinações de Exercícios</h2>
+        <div id="summary-content">
+            <h3>Sugestões de Treinamento</h3>
+            <p>Combine os exercícios da tabela de maneiras inteligentes para otimizar seus resultados. Abaixo estão algumas técnicas populares:</p>
+
+            <h4>1. Superconjuntos (Supersets)</h4>
+            <p>Execute dois exercícios em sequência, sem descanso entre eles. Ideal para aumentar a intensidade e o volume do treino em menos tempo.</p>
+            <ul>
+                <li><strong>Agonista-Antagonista:</strong> Combine exercícios para músculos opostos, como Rosca Direta (bíceps) e Tríceps Pulley (tríceps). Isso permite que um músculo descanse enquanto o outro trabalha.</li>
+                <li><strong>Mesmo Grupo Muscular:</strong> Combine dois exercícios para o mesmo músculo para levá-lo à fadiga. Exemplo: Supino Reto (composto) seguido de Crucifixo (isolado) para o peitoral.</li>
+            </ul>
+
+            <h4>2. Dropsets</h4>
+            <p>Execute um exercício até a falha, então reduza imediatamente o peso e continue fazendo mais repetições até a nova falha. Esta técnica é excelente para hipertrofia, pois aumenta o estresse metabólico no músculo.</p>
+            <p><strong>Exemplo:</strong> Faça Elevação Lateral com halteres de 10kg até a falha, então pegue halteres de 6kg e continue sem descanso.</p>
+
+            <h4>3. Foco em Objetivos Específicos</h4>
+            <ul>
+                <li><strong>Hipertrofia (Ganho de Massa):</strong> Foque em exercícios compostos com cargas mais altas (6-12 repetições). Use técnicas como supersets e dropsets para aumentar o estímulo.</li>
+                <li><strong>Resistência Muscular:</strong> Utilize cargas mais leves com um número maior de repetições (15-20 ou mais). Reduza o tempo de descanso entre as séries.</li>
+                <li><strong>Reabilitação ou Prevenção de Lesões:</strong> Priorize exercícios isolados com controle total do movimento e cargas leves. Fale com um fisioterapeuta para orientação. Para dores lombares, por exemplo, fortalecer o core (abdominais e lombar) com pranchas e elevações pélvicas é fundamental antes de partir para exercícios pesados como o Levantamento Terra.</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
